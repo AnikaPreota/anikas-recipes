@@ -1,0 +1,34 @@
+*{
+  background-color: #f6f0f0;
+  font-family: monospace;
+  
+}
+
+.header-text {
+  color: #706161;
+  font-size: 120%;
+}
+.subheader-text{
+  color: #927e7e;
+  font-size: 110%;
+
+}
+
+.normal-text{
+  color: #7a6767;
+}
+.warning-text {
+  color: gray;
+}
+
+.link-text{
+  color: #e99797
+}
+
+.border-divider {
+  width: 100%;          
+  height: 50px;         
+  background-image: url("./images/border.png");
+  background-repeat: repeat-x;
+  background-size: 300px auto; 
+}
